@@ -1,0 +1,6 @@
+# Python
+__pycache__/
+*.log
+
+# Virtual environment
+.venv/
